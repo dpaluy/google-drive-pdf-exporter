@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=360">
+  <title>PDF Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📄 PDF Exporter</h1>
+    <p class="subtitle">Google Drive Visible Page Export</p>
+
+    <div class="warning-box">
+      ⚠️ <strong>For documents you are authorized to access only.</strong>
+      Exports rendered page images — text layer, links, forms, and OCR metadata will not be preserved.
+    </div>
+
+    <section class="section">
+      <h2>Before Exporting</h2>
+      <ol>
+        <li>Open the document preview in Google Drive</li>
+        <li><strong>Zoom in</strong> (Ctrl + or Ctrl++) for higher resolution</li>
+        <li><strong>Scroll to the bottom</strong> to load all pages, then scroll back to top</li>
+      </ol>
+    </section>
+
+    <section class="section">
+      <h2>Export Options</h2>
+
+      <label class="option-group">
+        <span class="label-text">Quality:</span>
+        <select id="quality">
+          <option value="1.0">Maximum (JPEG 100%)</option>
+          <option value="0.92" selected>High (JPEG 92%)</option>
+          <option value="0.75">Medium (JPEG 75%)</option>
+        </select>
+      </label>
+
+      <label class="option-group">
+        <span class="label-text">Format:</span>
+        <select id="format">
+          <option value="jpeg">JPEG (smaller file)</option>
+          <option value="png">PNG (lossless, larger)</option>
+        </select>
+      </label>
+
+      <label class="option-group">
+        <span class="label-text">Page Layout:</span>
+        <select id="layout">
+          <option value="natural">Natural size (per-page orientation)</option>
+          <option value="fit-a4">Fit to A4 (auto portrait/landscape)</option>
+          <option value="fit-a4-portrait">Force A4 portrait</option>
+        </select>
+      </label>
+
+      <label class="option-group checkbox-group">
+        <input type="checkbox" id="autoScroll" checked>
+        <span>Auto-scroll to load all pages first</span>
+      </label>
+    </section>
+
+    <div class="button-group">
+      <button id="btnExportPdf" class="btn btn-primary">📥 Export PDF</button>
+      <button id="btnExportImages" class="btn btn-secondary">🖼️ Download Images</button>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+
+    <footer>
+      <p class="note">Based on community scripts from <a href="https://gist.github.com/dpaluy/74258794f7930401cc27262e0ea794dd" target="_blank">dpaluy/gist</a></p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

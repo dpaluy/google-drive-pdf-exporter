@@ -1,0 +1,144 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 380px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #333;
+  background: #fafafa;
+}
+
+.container { padding: 16px; }
+
+h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.warning-box {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  margin-bottom: 12px;
+  color: #664d03;
+}
+
+.section {
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+ol {
+  padding-left: 20px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.option-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.label-text {
+  flex-shrink: 0;
+  width: 80px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+select {
+  flex: 1;
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+  background: white;
+}
+
+.checkbox-group {
+  font-size: 12px;
+  gap: 6px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin: 0;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #1a73e8;
+  color: white;
+}
+.btn-primary:hover:not(:disabled) { background: #1557b0; }
+
+.btn-secondary {
+  background: #e8eaed;
+  color: #333;
+}
+.btn-secondary:hover:not(:disabled) { background: #dadce0; }
+
+.status {
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.status.hidden { display: none; }
+.status.info { background: #e8f0fe; color: #1a56a0; }
+.status.success { background: #e6f4ea; color: #137333; }
+.status.error { background: #fce8e6; color: #c5221f; }
+.status.warning { background: #fff3cd; color: #664d03; }
+
+footer {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 8px;
+  text-align: center;
+}
+
+.note {
+  font-size: 10.5px;
+  color: #999;
+}
+
+.note a { color: #1a73e8; text-decoration: none; }
+.note a:hover { text-decoration: underline; }

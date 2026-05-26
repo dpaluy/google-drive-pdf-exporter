@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Google Drive Visible PDF Exporter",
+  "version": "1.0.0",
+  "description": "Export visible/rendered pages from Google Drive document previews as PDF or images. For documents you are authorized to access.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://drive.google.com/*"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://drive.google.com/*"],
+      "js": ["lib/jspdf.umd.min.js", "content/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
